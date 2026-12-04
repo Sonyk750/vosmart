@@ -42,7 +42,7 @@ Un preț mult mai mic poate însemna verificări mai rare, mai puține documente
 
 ### 4. Prețul nu are unitate de calcul clară
 
-Prețul pe apartament e ușor de comparat. La VoSmart, de exemplu, prețurile afișate sunt de 4,5 lei pe apartament pe lună în pachetul Smart și 5,7 lei pe apartament pe lună în pachetul Premium; calculul pe exemple este în articolul despre [costul pe apartament](/blog/calcul-cost-cenzorat-pe-apartament-exemple). Orice ofertă trebuie să poată fi adusă la aceeași unitate.
+Prețul pe apartament e ușor de comparat. La VoSmart, de exemplu, prețurile afișate sunt de 4,5 lei pe apartament pe lună în pachetul Smart și 5,7 lei pe apartament pe lună în pachetul Premium; calculul pe exemple este în articolul despre [costul serviciilor de cenzorat](/blog/costul-serviciilor-de-cenzorat). Orice ofertă trebuie să poată fi adusă la aceeași unitate.
 
 ### 5. Nu e clar cine semnează raportul
 
@@ -54,7 +54,7 @@ Cenzorul nu trebuie să depindă de cel pe care îl verifică. Cere o declarați
 
 ### 7. Promite CECCAR sau „atestări” fără detalii
 
-Legea nu cere CECCAR pentru cenzorul asociației; dacă oferta vorbește despre un expert contabil, cere să afli cine anume e și în ce calitate lucrează cu firma (angajat, colaborator pe bază de contract). Detalii în articolul despre [cenzor cu CECCAR sau fără](/blog/cenzorat-ceccar-sau-fara-ceccar-ce-spune-legea). La VoSmart, de exemplu, colaborează pe bază de contract un expert contabil membru CECCAR; formularea exactă contează, nu o înlocui cu „toți cenzorii noștri sunt CECCAR”.
+Legea nu cere CECCAR pentru cenzorul asociației; dacă oferta vorbește despre un expert contabil, cere să afli cine anume e și în ce calitate lucrează cu firma (angajat, colaborator pe bază de contract). Detalii pe pagina despre [cenzorat CECCAR](/cenzorat-ceccar). La VoSmart, de exemplu, colaborează pe bază de contract un expert contabil membru CECCAR; formularea exactă contează, nu o înlocui cu „toți cenzorii noștri sunt CECCAR”.
 
 ### 8. Contractul are condiții ascunse
 

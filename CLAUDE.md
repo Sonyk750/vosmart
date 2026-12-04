@@ -88,6 +88,13 @@ SpokInvoice, SpokRank). De aceea, la fiecare articol nou:
    (ex. „servicii de cenzorat” → https://www.vosmart.ro/).
 3. Nu face articole care repeta continutul unei pagini-tinta — completeaza-l.
 
+## Blogul automat e OPRIT din 04.12.2026 — se lucrează după `SEO-DIRECTIE.md` (hotărât de Octav)
+
+Rutina cloud „VoSmart Blog” (`trig_015GXg2biqpBzS3ggPaxoXBJ`) e dezactivată: paginile care vând (/firma-de-cenzorat,
+/cenzorat-blocuri) stăteau pe locul ~74, îngropate de articole proprii pe aceeași întrebare. 10 articole s-au unit în
+ele, cu 301 (`ARTICOLE_UNITE` din `next.config.ts`). Nu o reporni în forma „2 articole NOI”. Regulile din
+`SEO-DIRECTIE.md` țin și pentru clipurile YouTube / postările Facebook.
+
 ## Blogul automat: până pe 31.01.2027 + direcția SEO săptămânală (hotărât de Octav, 26.11.2026)
 
 Regulile de aici au prioritate față de promptul rutinei de blog (inclusiv față de „fără dată de sfârșit”).

@@ -37,12 +37,48 @@ const steps = [
   ["04", "Emitem raportul", "Livrăm concluziile și recomandările într-un raport accesibil online."],
 ]
 
+// ── Conținut preluat din articolele unite în pagină (04.12.2026) ──
+// Search Console (04.09–02.12.2026): pagina era concurată pe „cenzor asociație…” de două
+// articole proprii pe aceeași întrebare — ce-este-cenzorat-asociatii-proprietari și
+// cenzorat-asociatii-pas-cu-pas. Articolele se scot cu 301 spre pagina asta; aici a rămas
+// doar ce e verificabil. Scoase la preluare, pentru că nu se sprijină pe lege sau pe cod:
+// pragul „de la 10 apartamente”, „cenzorul trebuie să fie atestat CECCAR”, amenzile,
+// duratele în ore și „răspunde patrimonial”.
+
+// Cine poate face controlul financiar-contabil — fără condiții inventate (legea nu cere CECCAR).
+const cineControleaza = [
+  ["Cenzor ales dintre proprietari", "Un proprietar ales de adunarea generală, de obicei cineva cu pregătire economică sau un vecin în care ceilalți au încredere. Calitatea verificării depinde de timpul și de metoda lui."],
+  ["Comisie de cenzori", "Mai multe persoane care își împart verificările. Ajută la asociațiile mari, dar cere coordonare: cine semnează raportul și cine răspunde de fiecare capitol."],
+  ["Persoană fizică sau firmă contractată", "Funcția preluată prin contract, cu program de verificări, raport scris și înlocuire prevăzută dacă persoana alocată nu mai poate continua."],
+]
+
+// Ritmul de lucru pe un an — un calendar uzual, nu o cerință fixă din lege.
+const calendar = [
+  ["Lunar", "Lista de întreținere, chitanțele, registrul de casă, extrasele bancare și facturile lunii."],
+  ["Trimestrial", "Situația cheltuielilor, restanțele, fondul de rulment și fondul de reparații, cu un raport scris către comitetul executiv."],
+  ["Anual", "Situația anuală, execuția bugetului, raportul pentru adunarea generală și propunerea privind descărcarea de gestiune."],
+]
+
+// Ce face cenzorul când găsește o diferență — formulat prudent, fără sancțiuni inventate.
+const nereguli = [
+  "cere administratorului explicații și documentele lipsă, în scris;",
+  "consemnează constatarea în raport, cu luna, suma și documentul-sursă;",
+  "propune măsuri de remediere și urmărește dacă au fost aplicate;",
+  "informează comitetul executiv și adunarea generală, care decid ce urmează;",
+  "în situațiile grave, adunarea generală poate hotărî sesizarea autorităților competente.",
+]
+
 const faqs = [
   ["Ce verifică un cenzor la o asociație de proprietari?", "Sunt verificate documentele financiar-contabile, încasările și plățile, registrele, listele de întreținere, fondurile, soldurile și documentele justificative ale asociației."],
   ["Cât de des se face verificarea?", "Frecvența se stabilește în funcție de mandat, volumul documentelor și nevoile asociației. Verificarea poate fi periodică, lunară, trimestrială sau pentru o perioadă punctuală."],
   ["Ce documente trebuie pregătite?", "De regulă sunt necesare listele de întreținere, facturile, chitanțele, extrasele bancare, registrul de casă, ordinele de plată, contractele și situația fondurilor."],
   ["Cum este folosită inteligența artificială?", "AI-ul VoSmart asistă analiza preliminară și organizarea informațiilor. Concluziile și raportul final sunt verificate și validate de un specialist uman."],
   ["De ce depinde tariful serviciului?", "Tariful depinde de numărul de apartamente, volumul documentelor, perioada analizată, frecvența verificărilor și complexitatea situației asociației."],
+  // Întrebări noi (04.12.2026), din articolele unite: ce-este-cenzorat-asociatii-proprietari, cenzorat-asociatii-pas-cu-pas.
+  ["Este obligatoriu cenzorul la o asociație de proprietari?", "Legea 196/2018 prevede că asociația de proprietari trebuie să aibă asigurat controlul financiar-contabil intern, printr-un cenzor sau o comisie de cenzori. Cine ocupă funcția și pe ce durată hotărăște adunarea generală."],
+  ["Cine poate fi cenzor al asociației?", "Un proprietar ales de adunarea generală, o comisie de cenzori sau o persoană fizică ori o firmă contractată pentru această funcție. Legea nu cere ca cenzorul să fie membru CECCAR; asociația poate alege totuși un profesionist cu această calitate."],
+  ["Ce face cenzorul dacă găsește nereguli?", "Cere explicații și documente administratorului, consemnează constatarea în raport și propune măsuri de remediere. Comitetul executiv și adunarea generală decid ce urmează, inclusiv, în situațiile grave, sesizarea autorităților."],
+  ["Care este diferența dintre cenzor și administrator?", "Administratorul ține evidențele, încasează și plătește. Cenzorul verifică ce a făcut administratorul și raportează proprietarilor. De aceea cele două roluri nu se cumulează la aceeași asociație."],
 ]
 
 const jsonLd = {
@@ -179,6 +215,116 @@ export default function CenzoratAsociatiiPage() {
                   <p className="mt-3 leading-7 text-slate-400">{text}</p>
                 </div>
               ))}
+            </div>
+          </div>
+        </div>
+      </section>
+
+      {/* Secțiuni adăugate pe 04.12.2026, din articolele unite în pagină (scoase cu 301):
+          ce-este-cenzorat-asociatii-proprietari și cenzorat-asociatii-pas-cu-pas.
+          De ce: cele două articole concurau pagina pe aceeași căutare. */}
+      <section id="ce-este" className="border-y border-white/8 bg-white/[.025] px-5 py-24 sm:px-6">
+        <div className="mx-auto max-w-7xl">
+          <p className="text-sm font-semibold uppercase tracking-[.22em] text-violet-300">Pe scurt</p>
+          <h2 className="mt-4 max-w-3xl text-3xl font-bold sm:text-5xl">Ce înseamnă cenzoratul asociațiilor de proprietari</h2>
+          <div className="mt-8 grid gap-8 leading-8 text-slate-300 lg:grid-cols-2">
+            <div className="space-y-4">
+              <p>
+                Cenzoratul este controlul financiar-contabil intern al asociației. Legea 196/2018 prevede că fiecare asociație de proprietari trebuie să aibă asigurat acest control, printr-un cenzor sau printr-o comisie de cenzori. Practic, cenzorul răspunde la o întrebare simplă pentru toți proprietarii: banii strânși prin lista de întreținere au ajuns acolo unde spun documentele?
+              </p>
+              <p>
+                Cenzorul nu administrează și nu plătește nimic. Administratorul ține evidențele, încasează cotele și achită facturile; cenzorul verifică ulterior aceste operațiuni și raportează comitetului executiv și adunării generale. Tocmai separarea rolurilor dă valoare verificării: cine controlează nu își verifică propria muncă.
+              </p>
+            </div>
+            <div className="space-y-4">
+              <p>
+                Fără un control făcut regulat, greșelile mici se adună: o factură trecută de două ori în listă, un fond folosit fără hotărâre, penalități calculate peste ce s-a aprobat. Proprietarii le observă târziu, de obicei la o diferență de sold pe care nimeni nu o mai poate explica, iar atunci conflictul cu administratorul e deja deschis.
+              </p>
+              <p>
+                Asociațiile care vor un mandat prin contract, nu prin voluntariat, pot apela la o{" "}
+                <Link href="/firma-de-cenzorat" className="text-cyan-300 underline underline-offset-4 hover:text-cyan-200">firmă de cenzorat</Link>. Pachetele și prețurile pe apartament sunt pe pagina de{" "}
+                <a href="https://www.vosmart.ro/" className="text-cyan-300 underline underline-offset-4 hover:text-cyan-200">servicii de cenzorat</a>.
+              </p>
+            </div>
+          </div>
+
+          <h3 className="mt-14 text-2xl font-semibold">Cine poate asigura controlul</h3>
+          <p className="mt-4 max-w-3xl leading-8 text-slate-400">
+            Adunarea generală alege varianta. Legea nu cere ca cenzorul să fie membru CECCAR; dacă asociația vrea totuși un profesionist cu această calitate, există varianta de{" "}
+            <Link href="/cenzorat-ceccar" className="text-cyan-300 underline underline-offset-4 hover:text-cyan-200">cenzorat CECCAR</Link>: VoSmart are colaborator, pe bază de contract, un expert contabil membru CECCAR.
+          </p>
+          <div className="mt-8 grid gap-5 md:grid-cols-3">
+            {cineControleaza.map(([title, text]) => (
+              <article key={title} className="rounded-3xl border border-white/8 bg-[#090d1c] p-7">
+                <h4 className="text-lg font-semibold">{title}</h4>
+                <p className="mt-3 leading-7 text-slate-400">{text}</p>
+              </article>
+            ))}
+          </div>
+        </div>
+      </section>
+
+      <section id="pas-cu-pas" className="px-5 py-24 sm:px-6">
+        <div className="mx-auto max-w-7xl">
+          <p className="text-sm font-semibold uppercase tracking-[.22em] text-cyan-300">Pas cu pas</p>
+          <h2 className="mt-4 max-w-3xl text-3xl font-bold sm:text-5xl">Cum decurge un an de cenzorat la o asociație</h2>
+          <p className="mt-6 max-w-3xl leading-8 text-slate-400">
+            Cenzoratul nu e o verificare făcută o dată pe an, chiar înainte de adunarea generală. Funcționează ca o urmărire continuă, cu trei repere. Ritmul exact se stabilește prin hotărâre sau prin contract; mai jos e cel folosit des.
+          </p>
+          <div className="mt-10 grid gap-5 md:grid-cols-3">
+            {calendar.map(([cand, ce]) => (
+              <div key={cand} className="rounded-3xl border border-white/10 bg-gradient-to-br from-cyan-500/[.08] to-transparent p-6">
+                <span className="text-sm font-bold uppercase tracking-[.18em] text-cyan-300">{cand}</span>
+                <p className="mt-3 leading-7 text-slate-300">{ce}</p>
+              </div>
+            ))}
+          </div>
+
+          <div className="mt-14 grid gap-10 leading-8 text-slate-300 lg:grid-cols-2">
+            <div className="space-y-6">
+              <div>
+                <h3 className="text-xl font-semibold text-white">1. Lista de întreținere, în fiecare lună</h3>
+                <p className="mt-2">
+                  Cenzorul verifică dacă fiecare cheltuială din listă are o factură sau un contract în spate, dacă s-a aplicat criteriul de repartizare aprobat și dacă sumele încasate se regăsesc în casă și în bancă. Aici apar cel mai des duplicările de facturi și alocările greșite, descrise în articolul despre{" "}
+                  <Link href="/blog/greseli-frecvente-cenzorat-asociatii" className="text-cyan-300 underline underline-offset-4 hover:text-cyan-200">greșelile frecvente în cenzoratul asociațiilor</Link>.
+                </p>
+              </div>
+              <div>
+                <h3 className="text-xl font-semibold text-white">2. Documentele financiare</h3>
+                <p className="mt-2">
+                  Registrul de casă, extrasele de cont, facturile furnizorilor, contractele și actele adiționale, statele de plată, situația restanțelor. Lista completă și ce se urmărește la fiecare este în ghidul despre{" "}
+                  <Link href="/blog/documente-verificate-de-cenzor" className="text-cyan-300 underline underline-offset-4 hover:text-cyan-200">documentele verificate de cenzor</Link>.
+                </p>
+              </div>
+              <div>
+                <h3 className="text-xl font-semibold text-white">3. Raportul periodic</h3>
+                <p className="mt-2">
+                  Constatările se scriu: ce s-a verificat, ce s-a găsit, situația soldurilor și a restanțelor, recomandările. Structura pe capitole o găsești în{" "}
+                  <Link href="/blog/raportul-de-cenzor-model-complet-2026" className="text-cyan-300 underline underline-offset-4 hover:text-cyan-200">modelul de raport de cenzor</Link>.
+                </p>
+              </div>
+            </div>
+            <div className="space-y-6">
+              <div>
+                <h3 className="text-xl font-semibold text-white">4. Fondurile asociației</h3>
+                <p className="mt-2">
+                  Fondul de rulment și fondul de reparații se urmăresc separat de cheltuielile curente: suma strânsă trebuie să corespundă hotărârii, iar fiecare folosire trebuie justificată și, la rulment, reconstituită. Metoda e detaliată în articolul despre{" "}
+                  <Link href="/blog/fondul-de-rulment-verificare-cenzor" className="text-cyan-300 underline underline-offset-4 hover:text-cyan-200">verificarea fondului de rulment</Link>.
+                </p>
+              </div>
+              <div>
+                <h3 className="text-xl font-semibold text-white">5. Adunarea generală</h3>
+                <p className="mt-2">
+                  Cenzorul prezintă raportul anual, răspunde la întrebările proprietarilor despre gestiune și își spune punctul de vedere asupra descărcării de gestiune și a bugetului propus. Decizia rămâne a proprietarilor; rolul lui e detaliat în articolul despre{" "}
+                  <Link href="/blog/adunarea-generala-si-rolul-cenzorului" className="text-cyan-300 underline underline-offset-4 hover:text-cyan-200">adunarea generală și rolul cenzorului</Link>.
+                </p>
+              </div>
+              <div className="rounded-3xl border border-violet-400/20 bg-violet-400/[.06] p-6">
+                <h3 className="text-xl font-semibold text-white">Când cenzorul găsește o problemă</h3>
+                <ul className="mt-3 list-disc space-y-1 pl-5 text-slate-300">
+                  {nereguli.map(item => <li key={item}>{item}</li>)}
+                </ul>
+              </div>
             </div>
           </div>
         </div>

@@ -17,16 +17,16 @@ Cenzorul de bloc se numește prin hotărârea adunării generale a asociației d
 
 ## Ce este un cenzor de bloc
 
-Cenzorul de bloc este persoana sau firma care verifică, independent de administrator, gestiunea financiar-contabilă a asociației și prezintă adunării generale un raport. Independența este esența funcției: cel care controlează banii nu poate fi cel care îi administrează. Detaliile despre rol sunt în [ce este cenzoratul asociațiilor de proprietari](/blog/ce-este-cenzorat-asociatii-proprietari), iar obligațiile pe larg în [cenzorat blocuri: obligațiile legale](/blog/cenzorat-blocuri-obligatii-legale).
+Cenzorul de bloc este persoana sau firma care verifică, independent de administrator, gestiunea financiar-contabilă a asociației și prezintă adunării generale un raport. Independența este esența funcției: cel care controlează banii nu poate fi cel care îi administrează. Detaliile despre rol sunt pe pagina despre [cenzorat asociații de proprietari](/cenzorat-asociatii), iar obligațiile pe larg în [cenzorat blocuri: obligațiile legale](/blog/cenzorat-blocuri-obligatii-legale).
 
 Legea 196/2018 stabilește cine poate fi cenzor și ce atribuții are. Înainte de adunare, citește textul actual pe legislatie.just.ro, pentru că legea poate fi modificată, și nu te baza pe un model găsit online fără să-l compari cu ea.
 
 ## Pașii de contractare, de la nevoie la contract
 
 1. **Comitetul executiv constată nevoia** și consemnează de când nu există cenzor sau când expiră mandatul curent.
-2. **Se strâng variante**: un proprietar cu pregătire economică sau juridică, o persoană din afara asociației sau o firmă. Comparația este în [firmă de cenzorat vs cenzor individual](/blog/firma-de-cenzorat-vs-cenzor-individual).
+2. **Se strâng variante**: un proprietar cu pregătire economică sau juridică, o persoană din afara asociației sau o firmă. Comparația este pe pagina despre [firmă de cenzorat](/firma-de-cenzorat).
 3. **Se cer oferte comparabile**, pe aceleași puncte. Folosește [modelul de cerere de ofertă](/blog/cerere-de-oferta-servicii-de-cenzorat-model).
-4. **Se verifică ofertantul**: calificarea cerută de lege, un exemplu de raport, lipsa conflictului de interese. Criteriile sunt în [cum alegi firma de cenzorat](/blog/cum-alegi-firma-de-cenzorat).
+4. **Se verifică ofertantul**: calificarea cerută de lege, un exemplu de raport, lipsa conflictului de interese. Criteriile sunt pe pagina despre [firmă de cenzorat](/firma-de-cenzorat).
 5. **Se convoacă adunarea generală**, cu punctul „numirea cenzorului” pe ordinea de zi.
 6. **Adunarea votează** și hotărârea se trece în procesul-verbal.
 7. **Se semnează contractul**, cu clauzele din [contract cu o firmă de cenzorat](/blog/contract-firma-de-cenzorat-clauze-de-verificat).
@@ -69,7 +69,7 @@ Dacă votul privește o firmă, cere în scris, înainte de adunare:
 - lista documentelor pe care le va cere administratorului, comparată cu [documentele verificate de cenzor](/blog/documente-verificate-de-cenzor);
 - rolul AI în proces, dacă firma folosește așa ceva: ce face automat și cine validează concluziile.
 
-Dacă prestatorul spune că are un expert CECCAR, verifică persoana în tabloul public de pe ceccar.ro. Legea nu cere CECCAR; explicația completă este în [cenzor cu CECCAR sau fără](/blog/cenzorat-ceccar-sau-fara-ceccar-ce-spune-legea).
+Dacă prestatorul spune că are un expert CECCAR, verifică persoana în tabloul public de pe ceccar.ro. Legea nu cere CECCAR; explicația completă este pe pagina despre [cenzorat CECCAR](/cenzorat-ceccar).
 
 ## Ce faci după vot
 

@@ -20,7 +20,7 @@ Independența are două fețe. Una este reală: cenzorul chiar nu are interese c
 ## Când se cere declarația
 
 - la **alegerea cenzorului**, ca anexă la hotărârea adunării generale (vezi [modelul de hotărâre pentru numirea cenzorului](/blog/model-hotarare-adunare-generala-numire-cenzor-bloc));
-- la **contractarea unei firme de cenzorat**, odată cu oferta, alături de întrebările din articolul [cum alegi firma de cenzorat](/blog/cum-alegi-firma-de-cenzorat);
+- la **contractarea unei firme de cenzorat**, odată cu oferta, alături de întrebările de pe pagina despre [firmă de cenzorat](/firma-de-cenzorat);
 - **anual**, când mandatul continuă, pentru că situația cenzorului se poate schimba;
 - **imediat**, dacă apare o schimbare: cenzorul începe să colaboreze cu administratorul sau cu un furnizor al asociației.
 

@@ -77,7 +77,7 @@ Unele aspecte sunt condiții de admisibilitate, nu puncte. Dacă o ofertă nu le
 
 - **Identitatea prestatorului**: firmă sau persoană identificabilă, cu date de contact verificabile.
 - **Conflictul de interese**: cenzorul nu trebuie să fie și furnizor sau administrator al aceleiași asociații.
-- **Calitatea invocată**: dacă o firmă spune că lucrează cu un expert contabil CECCAR, cere să vezi în scris cum este organizată colaborarea. Legea 196/2018 nu cere, ca regulă generală, ca cenzorul să fie CECCAR; ce spune legea și cum se pune problema în practică găsești în articolul [cenzor cu CECCAR sau fără](/blog/cenzorat-ceccar-sau-fara-ceccar-ce-spune-legea). Dacă adunarea generală vrea totuși un reper profesional, îl poate trece ca criteriu în grilă, la alegerea asociației. Despre această variantă avem și pagina [cenzorat CECCAR](https://www.vosmart.ro/cenzorat-ceccar).
+- **Calitatea invocată**: dacă o firmă spune că lucrează cu un expert contabil CECCAR, cere să vezi în scris cum este organizată colaborarea. Legea 196/2018 nu cere, ca regulă generală, ca cenzorul să fie CECCAR; ce spune legea și cum se pune problema în practică găsești pe pagina despre [cenzorat CECCAR](/cenzorat-ceccar). Dacă adunarea generală vrea totuși un reper profesional, îl poate trece ca criteriu în grilă, la alegerea asociației. Despre această variantă avem și pagina [cenzorat CECCAR](https://www.vosmart.ro/cenzorat-ceccar).
 
 Pentru verificarea contractului în sine, folosește lista din [clauzele de verificat în contractul cu firma de cenzorat](/blog/contract-firma-de-cenzorat-clauze-de-verificat).
 

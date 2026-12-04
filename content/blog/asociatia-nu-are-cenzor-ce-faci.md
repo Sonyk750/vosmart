@@ -67,7 +67,7 @@ Pasul 6 se sare cel mai des, si e cel care conteaza. Un cenzor numit azi nu rasp
 
 Legea cere ca persoana care indeplineste aceasta functie sa aiba pregatirea necesara pentru verificarea activitatii financiar-contabile, si stabileste incompatibilitatile — in primul rand, cenzorul nu poate fi in acelasi timp administrator sau membru al conducerii executive a aceleiasi asociatii.
 
-De aici vine si diferenta practica dintre un vecin binevoitor si un serviciu specializat: nu buna-credinta, ci capacitatea de a citi o balanta si de a sti ce sa ceara. Diferentele dintre cele doua variante sunt detaliate in articolul despre [firma de cenzorat versus cenzor individual](/blog/firma-de-cenzorat-vs-cenzor-individual).
+De aici vine si diferenta practica dintre un vecin binevoitor si un serviciu specializat: nu buna-credinta, ci capacitatea de a citi o balanta si de a sti ce sa ceara. Diferentele dintre cele doua variante sunt detaliate pe pagina despre [firmă de cenzorat](/firma-de-cenzorat).
 
 Pentru ce presupune concret activitatea, lista completa e in [documentele verificate de cenzor](/blog/documente-verificate-de-cenzor).
 

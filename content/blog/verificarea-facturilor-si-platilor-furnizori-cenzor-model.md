@@ -19,7 +19,7 @@ Pentru cenzorat asociații, acest control este cel mai concret mod de a proteja 
 
 Cea mai mare parte din banii unei asociații pleacă prin plăți către furnizori: energie, apă, gaze, salubritate, lift, curățenie, reparații. Aici apar și cele mai multe probleme: facturi plătite de două ori, plăți fără contract, sume diferite de cele din factură sau cheltuieli trecute în lista de întreținere fără document.
 
-Un [cenzor de asociație](/blog/ce-este-cenzorat-asociatii-proprietari) nu administrează banii și nu semnează plăți. El verifică, independent, dacă ceea ce a făcut administratorul se sprijină pe documente. Metoda este aceeași pe care o descriem în [verificarea listelor de întreținere](/blog/verificarea-listelor-de-intretinere-de-catre-cenzor), dar privită din partea furnizorilor.
+Un [cenzor de asociație](/cenzorat-asociatii) nu administrează banii și nu semnează plăți. El verifică, independent, dacă ceea ce a făcut administratorul se sprijină pe documente. Metoda este aceeași pe care o descriem în [verificarea listelor de întreținere](/blog/verificarea-listelor-de-intretinere-de-catre-cenzor), dar privită din partea furnizorilor.
 
 ## Traseul unei cheltuieli: cele 6 verigi
 

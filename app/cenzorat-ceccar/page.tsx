@@ -2,6 +2,8 @@
 // de contract. Răspunde la căutarea „cenzorat CECCAR”, pe care până pe 11.10.2026 n-o acoperea nicio
 // pagină. Ce cere legea de la cenzor e citat din Legea 196/2018 (art. 46 și 60): CECCAR NU e o
 // condiție legală — nu scrie pe pagină că ar fi, și nu atribui VoSmart atestări pe care nu le are.
+// Pe 04.12.2026 a preluat articolul cenzorat-ceccar-sau-fara-ceccar-ce-spune-legea (scos cu 301),
+// care concura pagina pe aceeași căutare: secțiunea „CECCAR sau fără” și patru întrebări din FAQ.
 import type { Metadata } from "next"
 import Image from "next/image"
 import Link from "next/link"
@@ -58,6 +60,11 @@ const faqs = [
   ["Ce documente trebuie pregătite?", "De regulă sunt necesare listele de întreținere, facturile, chitanțele, extrasele bancare, registrul de casă, ordinele de plată, contractele și situația fondurilor."],
   ["Cum este folosită inteligența artificială?", "AI-ul VoSmart asistă analiza preliminară și organizarea informațiilor. Concluziile și raportul final sunt verificate și validate de un specialist uman."],
   ["De ce depinde tariful serviciului?", "Tariful depinde de numărul de apartamente, volumul documentelor, perioada analizată, frecvența verificărilor și complexitatea situației asociației."],
+  // Adăugate pe 04.12.2026, din articolul cenzorat-ceccar-sau-fara-ceccar-ce-spune-legea (scos cu 301).
+  ["Este VoSmart firmă atestată CECCAR?", "Nu afirmăm asta. VoSmart are colaborator, pe bază de contract, un expert contabil membru CECCAR, care participă la verificarea gestiunii asociațiilor. Nu spunem nici că toți cenzorii noștri ar fi membri CECCAR."],
+  ["Cum verific dacă un expert contabil este membru CECCAR?", "Cere numele expertului și forma în care colaborează cu firma (angajat sau colaborator pe bază de contract), apoi caută-l în tabloul public de pe ceccar.ro. Cere să fie scris în contract cine semnează rapoartele și păstrează dovada verificării în dosarul asociației."],
+  ["Poate un cenzor fără CECCAR să facă o verificare corectă?", "Da. Un cenzor care îndeplinește condițiile de studii cerute de Legea 196/2018 și lucrează cu o metodă bună își poate face corect datoria. Calitatea se vede în raport — constatări legate de documente, diferențe explicate, recomandări — nu doar în titlu."],
+  ["Când merită să ceri un expert contabil CECCAR?", "Mai ales când evidența asociației e încărcată (mai multe scări, fonduri, penalități, contracte cu furnizori), după un conflict cu un fost administrator sau la suspiciuni de nereguli, când raportul poate fi contestat, și când proprietarii nu mai au încredere în verificările de până acum."],
 ]
 
 const jsonLd = {
@@ -180,6 +187,84 @@ export default function CenzoratCeccarPage() {
           <p className="mt-8 text-sm text-slate-500">
             Vezi și <Link href="/firma-de-cenzorat" className="text-violet-300 underline underline-offset-4">firmă de cenzorat</Link> și <Link href="/cenzorat-asociatii" className="text-violet-300 underline underline-offset-4">cenzorat asociații de proprietari</Link>.
           </p>
+        </div>
+      </section>
+
+      {/* ─── CECCAR sau fără: ce schimbă în practică (04.12.2026) ───
+          Preluat din cenzorat-ceccar-sau-fara-ceccar-ce-spune-legea, scos cu 301 pentru că
+          canibaliza pagina pe „cenzorat CECCAR”. Doar ce era deja în repo: art. 46, 60, 61 (citate mai
+          sus), tabloul public de pe ceccar.ro, textul legii pe legislatie.just.ro și formularea
+          confirmată de Octav despre expertul colaborator (CLAUDE.md, 11.10.2026). Fără obligații,
+          praguri sau articole noi de lege. */}
+      <section id="ceccar-sau-nu" className="px-5 py-24 sm:px-6">
+        <div className="mx-auto max-w-7xl">
+          <p className="text-sm font-semibold uppercase tracking-[.22em] text-cyan-300">Decizie informată</p>
+          <h2 className="mt-4 max-w-4xl text-3xl font-bold sm:text-5xl">Cenzor cu CECCAR sau fără: ce schimbă în practică</h2>
+          <div className="mt-6 grid gap-6 leading-8 text-slate-400 lg:grid-cols-2">
+            <p>
+              CECCAR este Corpul Experților Contabili și Contabililor Autorizați din România, organismul profesional al experților contabili și al contabililor autorizați. Pentru asociație, întrebarea practică nu e dacă legea cere CECCAR — nu cere —, ci ce câștigă blocul când verificarea o face un membru al acestei profesii și când e suficient un cenzor care îndeplinește doar condițiile din art. 60.
+            </p>
+            <p>
+              VoSmart are colaborator, pe bază de contract, un expert contabil membru CECCAR. Nu afirmăm că firma ca atare este atestată CECCAR și nici că toți cenzorii ei ar fi membri. Înainte de orice decizie, citiți textul actual al Legii 196/2018 pe legislatie.just.ro: legea se poate modifica, iar ce scrie acolo are întâietate față de orice rezumat, inclusiv acesta.
+            </p>
+          </div>
+
+          <div className="mt-12 grid gap-5 md:grid-cols-2">
+            <article className="rounded-3xl border border-white/8 bg-[#090d1c] p-7">
+              <h3 className="text-xl font-semibold">Ce aduce în plus un expert contabil CECCAR</h3>
+              <ul className="mt-4 space-y-3 leading-7 text-slate-400">
+                <li><strong className="text-slate-200">Profesie reglementată.</strong> Expertul face parte dintr-un organism profesional, cu tablou public în care calitatea de membru se poate verifica.</li>
+                <li><strong className="text-slate-200">Pregătire în contabilitate.</strong> Contează când evidența e încărcată: fonduri multiple, penalități, contracte cu furnizori.</li>
+                <li><strong className="text-slate-200">Semnătură identificabilă.</strong> Raportul poartă numele unei persoane verificabile profesional.</li>
+                <li><strong className="text-slate-200">Încredere în adunarea generală.</strong> Un raport semnat de un specialist verificabil este mai greu de contestat.</li>
+              </ul>
+              <p className="mt-4 text-sm leading-6 text-slate-500">Acestea sunt avantaje practice, nu garanții legale.</p>
+            </article>
+            <article className="rounded-3xl border border-white/8 bg-[#090d1c] p-7">
+              <h3 className="text-xl font-semibold">Ce rămâne valabil pentru orice cenzor</h3>
+              <p className="mt-4 leading-7 text-slate-400">
+                Un cenzor fără CECCAR, dar cu studiile cerute de lege și o metodă bună de lucru, își poate face corect datoria. Atribuțiile sunt aceleași pentru toți: verificarea gestiunii, a execuției bugetului, controalele de casierie și raportul anual (art. 61). Calitatea se vede în raport, nu doar în titlu — comparați ofertele după{" "}
+                <Link href="/blog/raportul-de-cenzor-model-complet-2026" className="text-cyan-300 underline underline-offset-4 hover:text-cyan-200">modelul de raport de cenzor</Link>.
+              </p>
+            </article>
+            <article className="rounded-3xl border border-white/8 bg-[#090d1c] p-7">
+              <h3 className="text-xl font-semibold">Când are sens să ceri CECCAR</h3>
+              <ul className="mt-4 space-y-3 leading-7 text-slate-400">
+                <li>Asociația are mai multe scări sau mai multe fonduri, iar evidența e complicată.</li>
+                <li>A existat un conflict cu fostul administrator sau există suspiciuni de nereguli, iar raportul poate ajunge în fața unei instanțe.</li>
+                <li>Proprietarii nu mai au încredere în verificările făcute până acum.</li>
+                <li>Asociația vrea verificări reluate periodic, cu rapoarte comparabile de la un an la altul.</li>
+              </ul>
+            </article>
+            <article className="rounded-3xl border border-white/8 bg-[#090d1c] p-7">
+              <h3 className="text-xl font-semibold">Când poate fi suficient un cenzor fără CECCAR</h3>
+              <ul className="mt-4 space-y-3 leading-7 text-slate-400">
+                <li>Asociație mică, cu evidență simplă și administrator în care proprietarii au încredere.</li>
+                <li>Verificare punctuală, de exemplu la predarea gestiunii.</li>
+                <li>Buget limitat — cu condiția ca cenzorul să îndeplinească cerințele de calificare din art. 60.</li>
+              </ul>
+            </article>
+          </div>
+
+          <div className="mt-12 rounded-3xl border border-violet-400/20 bg-violet-500/[.06] p-8">
+            <h3 className="text-2xl font-bold">Cum verifici un prestator care spune că are CECCAR</h3>
+            <ol className="mt-5 grid gap-3 text-slate-300 md:grid-cols-2">
+              {[
+                "Cere numele expertului contabil și forma în care colaborează cu firma: angajat sau colaborator pe bază de contract.",
+                "Caută persoana în tabloul public de pe ceccar.ro.",
+                "Cere să fie scris în contract cine semnează rapoartele.",
+                "Fii atent la formule vagi, ca „certificat CECCAR”: prestatorul trebuie să spună exact ce poate dovedi.",
+                "Păstrează dovada verificării în dosarul asociației.",
+              ].map((item, index) => (
+                <li key={item} className="flex gap-3"><span className="font-semibold text-violet-300">{index + 1}.</span><span>{item}</span></li>
+              ))}
+            </ol>
+            <p className="mt-6 leading-7 text-slate-400">
+              Clauzele care contează la semnare sunt în ghidul despre{" "}
+              <Link href="/blog/contract-firma-de-cenzorat-clauze-de-verificat" className="text-violet-300 underline underline-offset-4 hover:text-violet-200">contractul cu o firmă de cenzorat</Link>, iar pachetele și tarifele VoSmart sunt pe pagina de{" "}
+              <a href="https://www.vosmart.ro/" className="text-violet-300 underline underline-offset-4 hover:text-violet-200">servicii de cenzorat</a>.
+            </p>
+          </div>
         </div>
       </section>
 

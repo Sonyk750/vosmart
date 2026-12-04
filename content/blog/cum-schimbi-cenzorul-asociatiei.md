@@ -29,7 +29,7 @@ Asta are o consecinta practica: pana la adunare, nimic nu se schimba oficial, or
 
 1. **Se scrie concret ce nu functioneaza.** „Nu ne place" nu se voteaza. „Nu a prezentat raport pentru exercitiul financiar 2025, desi a fost solicitat in scris la data X" se voteaza.
 2. **Se identifica inlocuitorul.** O adunare care voteaza doar revocarea, fara sa numeasca pe cineva, lasa asociatia fara control financiar — adica exact problema pe care voia s-o rezolve.
-3. **Se cer oferte**, daca varianta e o firma de cenzorat. Aceleasi puncte pentru toate, altfel nu se pot compara. Criteriile sunt detaliate in articolul despre [cum alegi firma de cenzorat](/blog/cum-alegi-firma-de-cenzorat).
+3. **Se cer oferte**, daca varianta e o firma de cenzorat. Aceleasi puncte pentru toate, altfel nu se pot compara. Criteriile sunt detaliate pe pagina despre [firmă de cenzorat](/firma-de-cenzorat).
 4. **Se convoaca adunarea generala**, cu ambele puncte scrise explicit pe ordinea de zi: incetarea mandatului si numirea noului cenzor.
 5. **Se voteaza** si se consemneaza in procesul-verbal.
 6. **Se stabileste predarea**: ce documente si constatari trec la noul cenzor si pana cand.

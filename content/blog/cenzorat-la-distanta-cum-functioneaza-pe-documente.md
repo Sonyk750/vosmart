@@ -15,7 +15,7 @@ Cenzoratul la distanță înseamnă că firma de cenzorat verifică gestiunea as
 
 ## Ce este cenzoratul la distanță
 
-Este aceeași verificare independentă pe care o face orice cenzor, doar că fluxul de lucru este digital: documentele se încarcă într-un portal sau se trimit pe email, verificările se fac pe copii, iar rezultatul vine ca raport scris. Scopul nu se schimbă: să confirme că gestiunea asociației este corectă și documentată. Pentru contextul general, vezi [ce este cenzoratul asociațiilor de proprietari](/blog/ce-este-cenzorat-asociatii-proprietari).
+Este aceeași verificare independentă pe care o face orice cenzor, doar că fluxul de lucru este digital: documentele se încarcă într-un portal sau se trimit pe email, verificările se fac pe copii, iar rezultatul vine ca raport scris. Scopul nu se schimbă: să confirme că gestiunea asociației este corectă și documentată. Pentru contextul general, vezi pagina despre [cenzorat asociații de proprietari](/cenzorat-asociatii).
 
 Diferența față de un cenzor local este organizarea. Un cenzor din bloc vine la ședințe și vede documentele pe masă. O firmă la distanță cere documentele în format electronic, la termene fixe, și poate deservi mai multe asociații cu aceeași metodă.
 
@@ -51,7 +51,7 @@ Soluția practică este simplă: pentru casă, administratorul sau comitetul fac
 5. **Raportul**: concluziile, diferențele și recomandările ajung în raport. Structura este explicată în [modelul de raport al cenzorului](/blog/raportul-de-cenzor-model-complet-2026).
 6. **Urmărirea recomandărilor**: la verificarea următoare se vede ce s-a remediat.
 
-La VoSmart, în pachetul Smart documentele se încarcă online, sunt analizate asistat de AI, iar un specialist verifică și validează draftul de raport înainte de publicare; pachetul Premium adaugă verificare aprofundată de către un cenzor uman, observații și recomandări personalizate. Costul pe apartament este în [calculul pe exemple](/blog/calcul-cost-cenzorat-pe-apartament-exemple).
+La VoSmart, în pachetul Smart documentele se încarcă online, sunt analizate asistat de AI, iar un specialist verifică și validează draftul de raport înainte de publicare; pachetul Premium adaugă verificare aprofundată de către un cenzor uman, observații și recomandări personalizate. Costul pe apartament este în articolul despre [costul serviciilor de cenzorat](/blog/costul-serviciilor-de-cenzorat).
 
 ## Ce pregătești înainte să contractezi
 
@@ -63,7 +63,7 @@ Un cenzorat la distanță merge bine când asociația are documentele la îndem�
 - stabilește cine trimite documentele și până în ce zi a lunii;
 - decide cine are acces la raport (comitet, președinte, proprietari).
 
-Dacă ai de gând să compari oferte, folosește [grila de punctaj](/blog/grila-de-punctaj-oferte-firma-de-cenzorat-model) sau [lista de întrebări pentru prima discuție](/blog/intrebari-prima-discutie-cu-o-firma-de-cenzorat).
+Dacă ai de gând să compari oferte, folosește [grila de punctaj](/blog/grila-de-punctaj-oferte-firma-de-cenzorat-model) sau întrebările pentru prima discuție de pe pagina despre [firmă de cenzorat](/firma-de-cenzorat).
 
 ## Semnale că firma nu lucrează serios la distanță
 
@@ -73,7 +73,7 @@ Dacă ai de gând să compari oferte, folosește [grila de punctaj](/blog/grila-
 - nu precizează cine răspunde pentru concluzii;
 - nu explică ce se întâmplă cu documentele tale după verificare.
 
-Alegerea între o firmă și un cenzor individual este tratată în [firmă de cenzorat vs cenzor individual](/blog/firma-de-cenzorat-vs-cenzor-individual).
+Alegerea între o firmă și un cenzor individual este tratată pe pagina despre [firmă de cenzorat](/firma-de-cenzorat).
 
 ## Întrebări frecvente
 
@@ -90,7 +90,7 @@ Nu neapărat. Calitatea depinde de documentele primite și de cine validează co
 Un specialist, care validează concluziile și răspunde de raport. AI ajută la calcule și la potrivirea documentelor, dar nu înlocuiește răspunderea unui om.
 
 **Cum aleg firma potrivită?**
-Compară ce primești concret (raport, termene, clarificări), cine răspunde de concluzii și cât costă pe apartament. Ghidul [cum alegi firma de cenzorat](/blog/cum-alegi-firma-de-cenzorat) are criteriile complete.
+Compară ce primești concret (raport, termene, clarificări), cine răspunde de concluzii și cât costă pe apartament. Pagina despre [firmă de cenzorat](/firma-de-cenzorat) are criteriile complete.
 
 ## Legături utile
 

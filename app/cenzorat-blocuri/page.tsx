@@ -2,6 +2,7 @@ import type { Metadata } from "next"
 import Image from "next/image"
 import Link from "next/link"
 import { Ecosistem } from "@/app/components/Ecosistem";
+import { PACHETE_ASOCIATIE, costLunar, scrieLei } from "@/lib/preturi";
 
 const canonical = "https://www.vosmart.ro/cenzorat-blocuri"
 
@@ -45,6 +46,48 @@ const steps = [
   ["04", "Emitem raportul de cenzor", "Livrăm constatările, concluziile și recomandările într-un format pe care proprietarii îl pot citi și verifica."],
 ]
 
+// ── Conținut preluat din articolele unite în pagină (04.12.2026) ──
+// Search Console (04.09–02.12.2026): pagina era concurată pe „cenzor bloc” de articolele
+// cenzorat-blocuri-cu-ai-avantaje și cine-face-cenzorul-blocului-vecin-sau-firma, care se
+// scot cu 301 spre pagina asta. Scoase la preluare, pentru că nu se sprijină pe date reale:
+// procentele de precizie („>98%”), orele de lucru, costurile „de piață” și „atestat CECCAR”.
+
+// Prețurile vin din lib/preturi.ts (aceeași sursă ca pagina principală și plata Stripe),
+// ca exemplul de mai jos să nu rămână în urmă la o schimbare de tarif.
+const EXEMPLU_APARTAMENTE = 40
+const smart = PACHETE_ASOCIATIE.smart
+const premium = PACHETE_ASOCIATIE.premium
+const smartLuna = costLunar("smart", EXEMPLU_APARTAMENTE).lei
+const premiumLuna = costLunar("premium", EXEMPLU_APARTAMENTE).lei
+
+// Vecin voluntar sau firmă — comparația din cine-face-cenzorul-blocului-vecin-sau-firma.
+const comparatie = [
+  ["Cost", "Zero sau simbolic", "Preț fix pe apartament, scris în contract"],
+  ["Timp disponibil", "Depinde de programul lui", "Program de verificări stabilit în scris"],
+  ["Pregătire", "Variabilă", "Metodă de lucru repetabilă"],
+  ["Independență față de administrator", "Poate fi afectată de relațiile de vecinătate", "Relație strict contractuală"],
+  ["Continuitate", "Se oprește dacă se mută, se îmbolnăvește sau renunță", "Înlocuire prevăzută în contract"],
+  ["Raport", "Adesea scurt, uneori doar verbal", "Raport scris, cu constatări și recomandări"],
+]
+
+// Când merită discutată trecerea la o firmă.
+const semnale = [
+  "cenzorul actual nu mai prezintă rapoarte sau le prezintă doar la adunarea anuală;",
+  "verificările se fac „din ochi”, fără extrase, registru de casă și facturi;",
+  "volumul de documente al blocului depășește timpul unui voluntar;",
+  "există un conflict între proprietari și administrator și e nevoie de cineva care nu e parte;",
+  "s-a schimbat administratorul și gestiunea trebuie verificată la predare;",
+  "voluntarul vrea să renunțe și nu se găsește înlocuitor.",
+]
+
+// Ce face aplicația și ce rămâne la om — din cenzorat-blocuri-cu-ai-avantaje, fără cifre de precizie.
+const aiFace = [
+  ["Organizează documentele", "Facturile, extrasele, contractele și listele încărcate sunt clasificate și citite, fără transcriere de mână."],
+  ["Verifică încrucișat", "Facturile furnizorilor față de pozițiile din listă, plățile din extrase față de facturi, cheltuielile față de bugetul aprobat."],
+  ["Semnalează anomalii", "Aceeași factură plătită de două ori, sume ieșite din istoricul unui furnizor, variații neexplicate ale fondului de rulment."],
+  ["Pregătește draftul", "Constatările sunt puse într-un draft de raport, pe care specialistul îl verifică înainte de publicare."],
+]
+
 const faqs = [
   ["Ce înseamnă cenzorat pentru un bloc de locuințe?", "Este controlul financiar-contabil intern al asociației de proprietari care administrează blocul: verificarea încasărilor, a plăților, a listelor de întreținere, a fondurilor și a documentelor justificative, cu emiterea unui raport de cenzor conform Legii 196/2018."],
   ["Este obligatoriu cenzorul la asociațiile de bloc?", "Da. Legea 196/2018 prevede că asociația de proprietari trebuie să aibă asigurată activitatea de control financiar-contabil intern, printr-un cenzor sau o comisie de cenzori, indiferent de mărimea blocului."],
@@ -52,6 +95,11 @@ const faqs = [
   ["Ce se întâmplă dacă blocul are mai multe scări?", "Cheltuielile comune tuturor scărilor se repartizează diferit față de cele specifice unei singure scări. Cenzorul confirmă că separarea este aplicată corect și că proprietarii nu plătesc costuri care nu îi privesc."],
   ["Poate cenzorul verifica diferențele la apă?", "Da. Diferența dintre contorul de branșament și contoarele individuale intră în aria verificării: se urmărește modul de repartizare aprobat de asociație și aplicarea lui consecventă în fiecare lună."],
   ["Cât durează verificarea unui bloc?", "Depinde de numărul de apartamente și de perioada analizată. Analiza preliminară asistată de AI reduce semnificativ timpul necesar parcurgerii documentelor, iar concluziile sunt validate de un specialist."],
+  // Întrebări noi (04.12.2026), din articolele unite: cenzorat-blocuri-cu-ai-avantaje, cine-face-cenzorul-blocului-vecin-sau-firma.
+  ["Poate fi cenzor de bloc un vecin fără pregătire de contabil?", "Legea nu cere ca cenzorul să fie contabil sau membru CECCAR; adunarea generală alege persoana în care are încredere. În practică, calitatea verificărilor depinde de timpul și de metoda pe care le are cel ales."],
+  ["Cât costă un cenzor de bloc la VoSmart?", `Prețul este fix pe apartament: ${scrieLei(smart.leiPeApartament)} lei pe lună în pachetul ${smart.nume} și ${scrieLei(premium.leiPeApartament)} lei pe lună în pachetul ${premium.nume}. Pentru un bloc cu ${EXEMPLU_APARTAMENTE} de apartamente, asta înseamnă ${scrieLei(smartLuna)}, respectiv ${scrieLei(premiumLuna)} lei pe lună.`],
+  ["Cine decide schimbarea cenzorului blocului?", "Adunarea generală a proprietarilor, prin vot, după regulile din statut și din hotărârile asociației. Propunerea se pune pe ordinea de zi și se consemnează în hotărâre."],
+  ["Este legal cenzoratul blocului făcut cu ajutorul AI?", "Legea 196/2018 nu impune o metodă de lucru. AI-ul este un instrument al cenzorului, ca un program de contabilitate: organizează și compară documentele, iar concluziile și raportul rămân ale specialistului care le validează."],
 ]
 
 const jsonLd = {
@@ -213,6 +261,114 @@ export default function CenzoratBlocuriPage() {
                 </div>
               ))}
             </div>
+          </div>
+        </div>
+      </section>
+
+      {/* Secțiuni adăugate pe 04.12.2026, din articolele unite în pagină (scoase cu 301):
+          cine-face-cenzorul-blocului-vecin-sau-firma și cenzorat-blocuri-cu-ai-avantaje.
+          De ce: cele două articole concurau pagina pe „cenzor bloc”. */}
+      <section id="vecin-sau-firma" className="px-5 py-24 sm:px-6">
+        <div className="mx-auto max-w-7xl">
+          <p className="text-sm font-semibold uppercase tracking-[.22em] text-cyan-300">Cine face cenzorul blocului</p>
+          <h2 className="mt-4 max-w-3xl text-3xl font-bold sm:text-5xl">Cenzor bloc: un vecin sau o firmă?</h2>
+          <div className="mt-8 grid gap-8 leading-8 text-slate-300 lg:grid-cols-2">
+            <p>
+              Legea 196/2018 cere ca asociația să aibă control financiar-contabil intern, prin cenzor sau comisie de cenzori, dar nu cere ca persoana să fie membră CECCAR. În blocuri se întâlnesc două variante: un proprietar-voluntar ales de adunarea generală, adesea cineva cu pregătire în contabilitate sau pur și simplu un vecin de încredere, ori o{" "}
+              <Link href="/firma-de-cenzorat" className="text-cyan-300 underline underline-offset-4 hover:text-cyan-200">firmă de cenzorat</Link>{" "}
+              care preia funcția prin contract.
+            </p>
+            <p>
+              Rândul cel mai important din comparația de mai jos este independența. Un cenzor care locuiește pe aceeași scară cu administratorul sau cu președintele ezită uneori să pună întrebările incomode. O firmă nu are această presiune, iar relația ei cu asociația e scrisă în contract. Regulile generale, valabile pentru orice asociație, sunt pe pagina de{" "}
+              <Link href="/cenzorat-asociatii" className="text-cyan-300 underline underline-offset-4 hover:text-cyan-200">cenzorat asociații de proprietari</Link>.
+            </p>
+          </div>
+
+          <div className="mt-10 overflow-x-auto rounded-3xl border border-white/10">
+            <table className="w-full min-w-[640px] text-left text-sm">
+              <thead className="bg-white/[.04] text-slate-200">
+                <tr>
+                  <th className="px-5 py-4 font-semibold">Criteriu</th>
+                  <th className="px-5 py-4 font-semibold">Vecin voluntar</th>
+                  <th className="px-5 py-4 font-semibold">Firmă de cenzorat</th>
+                </tr>
+              </thead>
+              <tbody className="divide-y divide-white/8 text-slate-400">
+                {comparatie.map(([criteriu, vecin, firma]) => (
+                  <tr key={criteriu}>
+                    <td className="px-5 py-4 font-medium text-slate-200">{criteriu}</td>
+                    <td className="px-5 py-4">{vecin}</td>
+                    <td className="px-5 py-4">{firma}</td>
+                  </tr>
+                ))}
+              </tbody>
+            </table>
+          </div>
+
+          <div className="mt-14 grid gap-8 lg:grid-cols-2">
+            <div className="rounded-3xl border border-white/10 bg-white/[.03] p-7">
+              <h3 className="text-xl font-semibold">Semnale că blocul ar trebui să treacă la o firmă</h3>
+              <ul className="mt-4 list-disc space-y-2 pl-5 leading-7 text-slate-300">
+                {semnale.map(item => <li key={item}>{item}</li>)}
+              </ul>
+              <p className="mt-4 leading-7 text-slate-400">
+                Dacă asociația a rămas complet fără cenzor, pașii sunt alții și mai urgenți:{" "}
+                <Link href="/blog/asociatia-nu-are-cenzor-ce-faci" className="text-cyan-300 underline underline-offset-4 hover:text-cyan-200">asociația nu are cenzor, ce faci</Link>.
+              </p>
+            </div>
+            <div className="rounded-3xl border border-cyan-400/20 bg-cyan-400/[.05] p-7">
+              {/* Cifrele se calculează din lib/preturi.ts, nu se scriu de mână. */}
+              <h3 className="text-xl font-semibold">Cât costă, la prețurile VoSmart</h3>
+              <p className="mt-4 leading-7 text-slate-300">
+                Prețul este fix pe apartament: <strong className="text-white">{scrieLei(smart.leiPeApartament)} lei pe lună</strong> în pachetul {smart.nume} și <strong className="text-white">{scrieLei(premium.leiPeApartament)} lei pe lună</strong> în pachetul {premium.nume}. Pentru un bloc cu {EXEMPLU_APARTAMENTE} de apartamente: {scrieLei(smartLuna)} lei pe lună ({scrieLei(smartLuna * 12)} lei pe an) la {smart.nume}, respectiv {scrieLei(premiumLuna)} lei pe lună ({scrieLei(premiumLuna * 12)} lei pe an) la {premium.nume}.
+              </p>
+              <p className="mt-4 leading-7 text-slate-400">
+                {smart.nume}: documente încărcate online, analiză asistată de AI, draft de raport verificat de un specialist înainte de publicare. {premium.nume}: tot ce are {smart.nume}, plus verificare aprofundată de un cenzor uman, recomandări personalizate și prioritate la procesare. Calculul pe mai multe mărimi de asociație e în articolul despre{" "}
+                <Link href="/blog/costul-serviciilor-de-cenzorat" className="text-cyan-300 underline underline-offset-4 hover:text-cyan-200">costul serviciilor de cenzorat</Link>.
+              </p>
+            </div>
+          </div>
+
+          <h3 className="mt-14 text-2xl font-semibold">Cum propui schimbarea în adunarea generală</h3>
+          <ol className="mt-6 grid gap-4 leading-7 text-slate-300 md:grid-cols-2">
+            <li className="rounded-2xl border border-white/8 bg-black/20 p-5"><strong className="text-white">1. Discută cu cenzorul actual.</strong> Scopul e verificarea bună, nu schimbarea în sine; dacă el vrea să renunțe, discuția e simplă.</li>
+            <li className="rounded-2xl border border-white/8 bg-black/20 p-5"><strong className="text-white">2. Cere două sau trei oferte</strong> cu aceleași cerințe pentru toți, ca să fie comparabile; ajută{" "}<Link href="/blog/cerere-de-oferta-servicii-de-cenzorat-model" className="text-cyan-300 underline underline-offset-4 hover:text-cyan-200">modelul de cerere de ofertă</Link>.</li>
+            <li className="rounded-2xl border border-white/8 bg-black/20 p-5"><strong className="text-white">3. Compară livrabilele, nu doar prețul:</strong> ce documente se verifică, cât de des, ce raport primești și cine te înlocuiește dacă persoana alocată nu mai poate.</li>
+            <li className="rounded-2xl border border-white/8 bg-black/20 p-5"><strong className="text-white">4. Citește contractul înainte de vot:</strong> durată, preaviz, ce se întâmplă cu arhiva la încetare.</li>
+            <li className="rounded-2xl border border-white/8 bg-black/20 p-5"><strong className="text-white">5. Pune punctul pe ordinea de zi</strong> și anunță proprietarii cu costul pe apartament, nu doar cu suma totală.</li>
+            <li className="rounded-2xl border border-white/8 bg-black/20 p-5"><strong className="text-white">6. Votează și consemnează hotărârea;</strong> poți porni de la{" "}<Link href="/blog/model-hotarare-adunare-generala-numire-cenzor-bloc" className="text-cyan-300 underline underline-offset-4 hover:text-cyan-200">modelul de hotărâre pentru numirea cenzorului</Link>.</li>
+          </ol>
+          <p className="mt-6 max-w-3xl leading-8 text-slate-400">
+            Nu promite proprietarilor că o firmă „garantează că nu vor mai fi probleme”. Cenzorul verifică, semnalează și recomandă; administratorul ține în continuare evidențele, iar adunarea generală decide. Promisiunea corectă e controlul independent și continuu.
+          </p>
+        </div>
+      </section>
+
+      <section id="ai" className="border-y border-white/8 bg-white/[.025] px-5 py-24 sm:px-6">
+        <div className="mx-auto max-w-7xl">
+          <p className="text-sm font-semibold uppercase tracking-[.22em] text-violet-300">Cenzorat blocuri cu AI</p>
+          <h2 className="mt-4 max-w-3xl text-3xl font-bold sm:text-5xl">Ce face aplicația și ce rămâne la cenzor</h2>
+          <p className="mt-6 max-w-3xl leading-8 text-slate-400">
+            Un bloc produce în fiecare lună liste cu zeci de poziții, facturi de la mai mulți furnizori și extrase bancare. Verificate de mână, documentele acestea se parcurg pe sărite. Aplicația VoSmart preia partea de volum, iar specialistul se ocupă de interpretare. Cum sunt găsite diferențele e explicat în articolul despre{" "}
+            <Link href="/blog/cum-detecteaza-ai-anomaliile-financiare-asociatie" className="text-cyan-300 underline underline-offset-4 hover:text-cyan-200">cum detectează AI-ul anomaliile financiare</Link>.
+          </p>
+          <div className="mt-10 grid gap-5 md:grid-cols-2 lg:grid-cols-4">
+            {aiFace.map(([title, text]) => (
+              <article key={title} className="rounded-3xl border border-white/8 bg-[#090d1c] p-6">
+                <h3 className="text-lg font-semibold">{title}</h3>
+                <p className="mt-3 leading-7 text-slate-400">{text}</p>
+              </article>
+            ))}
+          </div>
+          <div className="mt-10 grid gap-6 leading-8 text-slate-300 md:grid-cols-2">
+            <p>
+              Ce nu face AI-ul: nu decide ce înseamnă o diferență, nu propune descărcarea de gestiune și nu explică raportul proprietarilor. O factură dublă poate fi o greșeală de introducere sau o plată nejustificată; asta o stabilește omul, din documente și din discuția cu administratorul. Raportul final e verificat și validat înainte de publicare, pe structura din{" "}
+              <Link href="/blog/raportul-de-cenzor-model-complet-2026" className="text-cyan-300 underline underline-offset-4 hover:text-cyan-200">modelul de raport de cenzor</Link>.
+            </p>
+            <p>
+              Pentru asociație, avantajul e ritmul: diferențele se văd în luna în care apar, nu la adunarea anuală, iar fiecare constatare rămâne legată de documentul din care vine. Detaliile pachetelor sunt pe pagina de{" "}
+              <a href="https://www.vosmart.ro/" className="text-cyan-300 underline underline-offset-4 hover:text-cyan-200">servicii de cenzorat</a>.
+            </p>
           </div>
         </div>
       </section>

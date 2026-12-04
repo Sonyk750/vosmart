@@ -21,7 +21,7 @@ Dacă încă nu ai semnat, ordinea obișnuită este:
 
 1. Adunarea generală hotărăște contractarea serviciilor de cenzorat, cu cvorumul prevăzut de lege și de regulament. Un [model de hotărâre](/blog/model-hotarare-adunare-generala-numire-cenzor-bloc) te scutește de improvizații.
 2. Comitetul cere oferte, de preferință scris și comparabil, cu [cererea de ofertă](/blog/cerere-de-oferta-servicii-de-cenzorat-model).
-3. Asociația alege firma, după criterii de independență, experiență și mod de lucru. Ghidul [cum alegi firma de cenzorat](/blog/cum-alegi-firma-de-cenzorat) enumeră criteriile.
+3. Asociația alege firma, după criterii de independență, experiență și mod de lucru. Pagina despre [firmă de cenzorat](/firma-de-cenzorat) enumeră criteriile.
 4. Se semnează contractul, cu obiectul, frecvența controalelor, livrabilele și confidențialitatea.
 
 ## Ziua 1–7: preluarea documentelor

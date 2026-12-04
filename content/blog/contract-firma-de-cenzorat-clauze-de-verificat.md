@@ -19,7 +19,7 @@ VoSmart este o firmă de cenzorat cu sediul în București, care lucrează cu as
 
 Oferta comercială spune ce se promite. Contractul spune ce poți cere. Între cele două apar adesea diferențe: „verificări periodice" în ofertă devine „la solicitare" în contract, iar „raport" devine o simplă adresă de două rânduri.
 
-Legea 196/2018 prevede că asociația are cenzor sau comisie de cenzori, iar funcția poate fi îndeplinită și de o persoană juridică specializată. În acest caz, relația se reglementează printr-un contract de prestări servicii, aprobat în prealabil de adunarea generală. Despre pașii de alegere a firmei am scris în [cum alegi firma de cenzorat](/blog/cum-alegi-firma-de-cenzorat); aici ne oprim la partea contractuală.
+Legea 196/2018 prevede că asociația are cenzor sau comisie de cenzori, iar funcția poate fi îndeplinită și de o persoană juridică specializată. În acest caz, relația se reglementează printr-un contract de prestări servicii, aprobat în prealabil de adunarea generală. Despre pașii de alegere a firmei am scris pe pagina despre [firmă de cenzorat](/firma-de-cenzorat); aici ne oprim la partea contractuală.
 
 ## Clauzele pe care le verifici, pe rând
 
@@ -38,7 +38,7 @@ Obiectul trebuie să enumere ce se verifică, nu doar „serviciul de cenzorat".
 - casieria și extrasele de cont;
 - execuția bugetului aprobat de adunarea generală.
 
-Dacă vrei să știi ce înseamnă concret fiecare, vezi [ce includ serviciile de cenzorat](/blog/ce-includ-serviciile-de-cenzorat).
+Dacă vrei să știi ce înseamnă concret fiecare, vezi ce include serviciul pe pagina despre [firmă de cenzorat](/firma-de-cenzorat).
 
 ### 3. Frecvența verificărilor
 

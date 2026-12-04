@@ -22,6 +22,26 @@ const COMUNE = [
   { key: "Permissions-Policy", value: "camera=(), microphone=(), geolocation=()" },
 ];
 
+// ── Articolele de blog unite în paginile care vând ───────────────────────────
+// Search Console (04.09–02.12.2026): /firma-de-cenzorat și /cenzorat-blocuri stăteau pe
+// locul ~74, /cenzorat-asociatii pe 19, îngropate de articole proprii pe aceeași
+// întrebare (cum alegi firma, ce include serviciul, ce este cenzoratul…). Conținutul
+// util a intrat în pagina care vinde; 301-ul păstrează vizitatorii și linkurile din
+// afară. Articolele-model (raportul de cenzor etc.) rămân. Nu le scoate de aici și nu
+// recrea slug-urile.
+const ARTICOLE_UNITE: [string, string][] = [
+  ["cum-alegi-firma-de-cenzorat", "/firma-de-cenzorat"],
+  ["ce-includ-serviciile-de-cenzorat", "/firma-de-cenzorat"],
+  ["intrebari-prima-discutie-cu-o-firma-de-cenzorat", "/firma-de-cenzorat"],
+  ["firma-de-cenzorat-vs-cenzor-individual", "/firma-de-cenzorat"],
+  ["cenzorat-ceccar-sau-fara-ceccar-ce-spune-legea", "/cenzorat-ceccar"],
+  ["ce-este-cenzorat-asociatii-proprietari", "/cenzorat-asociatii"],
+  ["cenzorat-asociatii-pas-cu-pas", "/cenzorat-asociatii"],
+  ["cenzorat-blocuri-cu-ai-avantaje", "/cenzorat-blocuri"],
+  ["cine-face-cenzorul-blocului-vecin-sau-firma", "/cenzorat-blocuri"],
+  ["calcul-cost-cenzorat-pe-apartament-exemple", "/blog/costul-serviciilor-de-cenzorat"],
+];
+
 const nextConfig: NextConfig = {
   // `sharp` are binare native (libvips). Trecut prin bundler ar fi rescris in
   // JavaScript si si-ar pierde legatura cu ele; lasat extern, e cerut la rulare
@@ -43,6 +63,7 @@ const nextConfig: NextConfig = {
     return [
       { source: "/clienti", destination: "/login", permanent: true },
       { source: "/clienti/:rest*", destination: "/login", permanent: true },
+      ...ARTICOLE_UNITE.map(([din, spre]) => ({ source: `/blog/${din}`, destination: spre, permanent: true })),
     ];
   },
 

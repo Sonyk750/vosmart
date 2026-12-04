@@ -82,7 +82,7 @@ Pune ofertele într-un tabel simplu. Mai jos este un model orientativ:
 | Termen de livrare | | | |
 | Costuri separate | | | |
 
-Nu alege automat cea mai ieftină ofertă. O ofertă mult sub celelalte poate însemna verificări superficiale sau costuri adăugate ulterior. Ghidul [cum alegi firma de cenzorat](/blog/cum-alegi-firma-de-cenzorat) detaliază semnalele de alarmă, iar [clauzele de verificat în contract](/blog/contract-firma-de-cenzorat-clauze-de-verificat) te ajută după ce ai ales.
+Nu alege automat cea mai ieftină ofertă. O ofertă mult sub celelalte poate însemna verificări superficiale sau costuri adăugate ulterior. Pagina despre [firmă de cenzorat](/firma-de-cenzorat) detaliază semnalele de alarmă, iar [clauzele de verificat în contract](/blog/contract-firma-de-cenzorat-clauze-de-verificat) te ajută după ce ai ales.
 
 ## Cum decizi în asociație
 

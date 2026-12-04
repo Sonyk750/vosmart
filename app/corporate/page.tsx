@@ -295,9 +295,10 @@ export default function CorporatePage() {
               Platforma este gândită pentru firmele de cenzorat care administrează portofolii de la câteva
               asociații până la zeci de dosare lunar, dar și pentru cenzorii persoane fizice care vor să
               treacă la un flux digital. Diferența dintre cele două forme de organizare — continuitate,
-              răspundere contractuală și capacitate de lucru — este explicată în articolul despre{" "}
-              <Link href="/blog/firma-de-cenzorat-vs-cenzor-individual" className="text-cyan-300 hover:underline">
-                firmă de cenzorat vs cenzor individual
+              răspundere contractuală și capacitate de lucru — este explicată pe pagina despre{" "}
+              {/* 04.12.2026: articolul firma-de-cenzorat-vs-cenzor-individual a fost unit în /firma-de-cenzorat (scos cu 301); linkul trimite direct acolo. */}
+              <Link href="/firma-de-cenzorat" className="text-cyan-300 hover:underline">
+                firmă de cenzorat
               </Link>. Dacă reprezinți o asociație care caută un cenzor, nu o firmă care oferă servicii, pagina
               potrivită este{" "}
               <Link href="/cenzorat-asociatii" className="text-cyan-300 hover:underline">
