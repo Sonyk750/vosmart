@@ -66,6 +66,15 @@ export async function POST(req: NextRequest) {
 async function plataIntrata(sesiune: Stripe.Checkout.Session) {
   const existenta = await prisma.comanda.findUnique({ where: { stripeSessionId: sesiune.id } });
 
+  // Doar plățile pornite de pe site (app/api/stripe/checkout pune `pachet` în metadate și
+  // scrie rândul comenzii). Contul Stripe VoSmart primește și plata facturilor emise din
+  // SpokInvoice (metadata.sursa = "spokinvoice-factura", butonul „Plătește cu cardul" din
+  // emailul facturii) — pe 06.12.2026 două au ajuns aici, au devenit comenzi cu „pachet
+  // necunoscut" și asociația a primit confirmarea de abonament nou. Pe acelea le înregistrează
+  // și le confirmă SpokInvoice, prin webhook-ul lui; aici se ignoră.
+  if (metadata(sesiune, "sursa") === "spokinvoice-factura") return;
+  if (!existenta && !metadata(sesiune, "pachet")) return;
+
   // Stripe repeta acelasi eveniment pana primeste 200. Fara oprirea asta,
   // clientul ar primi confirmarea de cinci ori.
   if (existenta?.status === "platita") return;
